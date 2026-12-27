@@ -18,9 +18,9 @@
     "postinstall": "wxt prepare"
   },
   "devDependencies": {
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.5.0",
     "happy-dom": "21.0.4",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "wxt": "0.21.5"
   }
 }
